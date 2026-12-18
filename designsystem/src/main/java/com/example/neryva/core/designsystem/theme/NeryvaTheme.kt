@@ -7,29 +7,35 @@ import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 
 private val DarkColorScheme = darkColorScheme(
-    primary = Aqua,
-    secondary = Seafoam,
-    tertiary = Coral,
-    background = OceanDeep,
-    surface = OceanBlue,
-    onPrimary = OceanDeep,
-    onSecondary = OceanDeep,
-    onTertiary = OceanDeep,
-    onBackground = IceWhite,
-    onSurface = IceWhite
+    primary = ActionBlue,
+    secondary = BrandCyan,
+    tertiary = Success,
+    background = Abyss,
+    surface = Panel,
+    surfaceVariant = ElevatedSurface,
+    outline = SubtleBorder,
+    onPrimary = Abyss,
+    onSecondary = Abyss,
+    onTertiary = Abyss,
+    onBackground = PrimaryText,
+    onSurface = PrimaryText,
+    onSurfaceVariant = SecondaryText
 )
 
 private val LightColorScheme = lightColorScheme(
-    primary = OceanBlue,
-    secondary = Aqua,
-    tertiary = Coral,
-    background = IceWhite,
-    surface = Seafoam,
-    onPrimary = IceWhite,
-    onSecondary = OceanDeep,
-    onTertiary = OceanDeep,
-    onBackground = OceanDeep,
-    onSurface = OceanDeep
+    primary = ActionBlue,
+    secondary = BrandCyan,
+    tertiary = Success,
+    background = PrimaryText,
+    surface = PrimaryText,
+    surfaceVariant = ElevatedSurface,
+    outline = SubtleBorder,
+    onPrimary = Abyss,
+    onSecondary = Abyss,
+    onTertiary = Abyss,
+    onBackground = Abyss,
+    onSurface = Abyss,
+    onSurfaceVariant = SecondaryText
 )
 
 @Composable
